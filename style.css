@@ -584,3 +584,38 @@ section {
         padding: 20px;
     }
 }
+/* Personal Logo */
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+/* Resume Download Button */
+
+.resume-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #7c3aed;
+    transform: translateY(-3px);
+}
